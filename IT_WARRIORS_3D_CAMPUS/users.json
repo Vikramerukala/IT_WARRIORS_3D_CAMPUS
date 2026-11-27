@@ -1,0 +1,50 @@
+{
+    "vikramerukala@gmail.com": {
+        "name": "VIKRAM",
+        "email": "vikramerukala@gmail.com",
+        "password": "4b2c34c64ecdc7868d3f6fac74daa1b0:bfbdaa57a8e16bc9ef3870092ee50662b0c23cf2cfa3efce2b17f518b32271c1",
+        "role": "admin",
+        "college_id": "",
+        "course": "",
+        "graduation_year": 0,
+        "active": true,
+        "verification_status": "admin",
+        "joined_at": "2026-11-27 08:41:32"
+    },
+    "sravya@gmail.com": {
+        "name": "sravya",
+        "email": "sravya@gmail.com",
+        "password": "ea2f2ca0a3c2ef18c560af534e53ac0e:18c6268c68bf7296df067295126dceb4eb8904a7aa79ae291293fc5bcd2cdad4",
+        "role": "student",
+        "college_id": "24C41A6782",
+        "course": "B.Tech - CSE",
+        "graduation_year": 2029,
+        "active": true,
+        "verification_status": "auto-approved-self-attested",
+        "joined_at": "2026-11-27 08:58:41"
+    },
+    "hasini@gmail.com": {
+        "name": "hasini",
+        "email": "hasini@gmail.com",
+        "password": "4d874e13c0bc1728f0445c6c7b417b92:7c92337fa7946a3d68debd68bb858f2780d01a6da8e62947341dd81c5b642657",
+        "role": "student",
+        "college_id": "24C41A3304",
+        "course": "B.Tech - IT",
+        "graduation_year": 2028,
+        "active": true,
+        "verification_status": "auto-approved-self-attested",
+        "joined_at": "2026-11-27 10:34:12"
+    },
+    "raju@gmail.com": {
+        "name": "raju",
+        "email": "raju@gmail.com",
+        "password": "dfc43030276f6e1d6a588aaff8777716:18e0830f1028bcfd8964924b1045b2ac68044493a820fc9e6748b93cf8658e54",
+        "role": "student",
+        "college_id": "24C41A3303",
+        "course": "B.Tech - IT",
+        "graduation_year": 2028,
+        "active": true,
+        "verification_status": "auto-approved-self-attested",
+        "joined_at": "2026-11-27 11:03:44"
+    }
+}
